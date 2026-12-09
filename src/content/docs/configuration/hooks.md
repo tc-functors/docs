@@ -33,14 +33,22 @@ We can also scope it to env and sandboxes:
 
 ```
 {
-  "pre": {},
-  "post" {},
+  "pre": [
+    {}
+  ],
+  "post": [
+    {}
+  ],
   "scoped": [
     {
       "env": ["prod"],
-      "sandbox": ["stable"]
-      "pre": {},
-      "post" {},
+      "sandbox": ["stable"],
+      "pre": [
+        {}
+      ],
+      "post": [
+        {}
+      ]
     }
   ]
 }
