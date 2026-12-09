@@ -13,6 +13,10 @@ name: String
 infra: <String>
 recursive: <false>
 
+logs:
+  include_execution_data: true
+  retention_days: days
+
 nodes:
   ignore: [<path>]
   dirs: [<path>]

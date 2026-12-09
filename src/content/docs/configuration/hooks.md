@@ -28,3 +28,20 @@ Example:
 
 In the above, building an extension is run before creating the topology and test is run after creating the topology in a sandbox.
 The hooks are run sequentially. `on_failure` specifies a command to run or identifiers like `exit`, `notify` etc.
+
+We can also scope it to env and sandboxes:
+
+```
+{
+  "pre": {},
+  "post" {},
+  "scoped": [
+    {
+      "env": ["prod"],
+      "sandbox": ["stable"]
+      "pre": {},
+      "post" {},
+    }
+  ]
+}
+```
