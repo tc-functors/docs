@@ -220,10 +220,6 @@ export default defineConfig({
               link: "/workflows/llm",
             },
             {
-              label: "Develop (Clojure)",
-              link: "/workflows/clojure",
-            },
-            {
               label: "Tests",
               link: "/workflows/test",
             },
